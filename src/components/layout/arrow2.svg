@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="5px" height="10px" viewBox="0 0 5 10" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 43 (38999) - http://www.bohemiancoding.com/sketch -->
+    <title>Rectangle</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="控件－树" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="tree-copy" transform="translate(-191.000000, -296.000000)" fill="#2196F3">
+            <polygon id="Rectangle" points="191 301 196 296 196 306"></polygon>
+        </g>
+    </g>
+</svg>

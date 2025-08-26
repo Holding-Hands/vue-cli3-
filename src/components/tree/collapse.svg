@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 48.2 (47327) - http://www.bohemiancoding.com/sketch -->
+    <title>目录折叠</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="27.7900291%" id="linearGradient-1">
+            <stop stop-color="#97DEFF" offset="0%"></stop>
+            <stop stop-color="#6BCCF9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50.000006%" y1="88.149713%" x2="50.000006%" y2="8.99433992%" id="linearGradient-2">
+            <stop stop-color="#67CBF8" offset="0%"></stop>
+            <stop stop-color="#94DDFF" stop-opacity="0.768851902" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#000000" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#000000" stop-opacity="0.19" offset="100%"></stop>
+        </linearGradient>
+        <path d="M0,3.76437707 C0,3.34194833 0.362611315,3 0.80991504,3 L15.190085,3 C15.6371916,3 16,3.34222327 16,3.76437707 L16,7.42550719 L16,12.5539376 C16,12.8004524 15.7885245,13 15.5276564,13 L0.47234364,13 C0.211848587,13 0,12.8002911 0,12.5539376 L0,7.42550719 L0,3.76437707 Z" id="path-4"></path>
+    </defs>
+    <g id="控件－树" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="目录折叠">
+            <g id="default-blue-copy-2" transform="translate(0.000000, 1.000000)">
+                <path d="M15,1 C15.4471067,1 16,1.66864482 16,2.13201292 L16,7.28623208 L16,12.5105767 C16,12.7807463 15.7885245,13 15.5276564,13 L0.47234364,13 C0.211848587,13 0,12.7808777 0,12.5105767 L0,7.28623208 L0,2.13201292 C0,2.11338818 0.000584854497,2.09490619 0.0017365612,2.07658552 C0.000584843182,2.0582779 0,2.03981007 0,2.02120068 L0,0.838757588 C0,0.375358947 0.362657653,0 0.810018539,0 L4.52331479,0 C4.84830427,0 5.12836234,0.197942395 5.25742655,0.483681931 C5.25771638,0.481372123 5.3811443,0.624073551 5.45424493,0.812036775 C5.52734556,1 6.01551773,1 6.01551773,1 C6.01551773,1 6.18554116,0.997588364 6.23915299,1 L15,1 Z" id="back-copy" fill="url(#linearGradient-1)"></path>
+                <path d="M0,7.4248277 L0,3.76705751 C0,3.34304274 0.362611315,3 0.80991504,3 L15.190085,3 C15.6371916,3 16,3.34342335 16,3.76705751 L16,7.4248277 L16,12.5526162 C16,12.7999916 15.7885245,13 15.5276564,13 L0.47234364,13 C0.211848587,13 0,12.7996994 0,12.5526162 L0,7.4248277 L0,7.4248277 Z" id="top" fill="#FFFFFF" opacity="0.5"></path>
+                <g id="light-line">
+                    <use fill="url(#linearGradient-2)" fill-rule="evenodd" xlink:href="#path-4"></use>
+                    <path stroke="url(#linearGradient-3)" stroke-width="1" d="M0.5,12.5 L15.5,12.5 L15.5,3.76437707 C15.5,3.62512635 15.3673969,3.5 15.190085,3.5 L0.80991504,3.5 C0.632365028,3.5 0.5,3.62489169 0.5,3.76437707 L0.5,12.5 Z"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
